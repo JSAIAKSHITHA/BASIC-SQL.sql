@@ -1,0 +1,11 @@
+create database ipl;
+create table cricket(teamname varchar(20),players varchar(20),teamleader varchar(20),win int,loss int,tmatchesplayed int);
+desc cricket;
+insert into cricket values("csk","dhoni","ruthuraj",4,3,7),("rcb","virat","rajat",4,2,6),("gt","rashid","gill",5,2,7),("mi","hardik","rohit",5,2,7),("rr","vaibhav,jadeja","riyan",5,2,7);
+select *from cricket;
+alter table cricket add battername varchar(20);
+desc cricket;
+alter table cricket change  tmatchesplayed   totalmatchesplayed int;
+desc cricket;
+alter table cricket rename cri;
+desc cri;
